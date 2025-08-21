@@ -1,0 +1,260 @@
+/* WooCommerce Chatbot Admin Styles */
+
+.stats-container {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.stat-card h3 {
+    margin: 0;
+    font-size: 32px;
+    font-weight: bold;
+    line-height: 1.2;
+}
+
+.stat-card p {
+    margin: 8px 0 0 0;
+    color: #666;
+    font-size: 14px;
+}
+
+/* Knowledge Base Form Styles */
+#knowledge-form {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+#knowledge-form h3 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #0073aa;
+    padding-bottom: 10px;
+}
+
+#knowledge-form .form-table th {
+    width: 120px;
+    font-weight: 600;
+}
+
+#knowledge-form .form-table td input,
+#knowledge-form .form-table td textarea {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Button Styles */
+.button.button-primary {
+    background: #0073aa;
+    border-color: #0073aa;
+    transition: all 0.2s ease;
+}
+
+.button.button-primary:hover {
+    background: #005a87;
+    border-color: #005a87;
+    transform: translateY(-1px);
+}
+
+.edit-btn {
+    background: #0073aa;
+    color: white;
+    border: none;
+    margin-right: 5px;
+}
+
+.edit-btn:hover {
+    background: #005a87;
+    color: white;
+}
+
+.delete-btn {
+    background: #dc3232;
+    color: white;
+    border: none;
+}
+
+.delete-btn:hover {
+    background: #a00;
+    color: white;
+}
+
+/* Table Styles */
+.wp-list-table {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.wp-list-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #0073aa;
+}
+
+.wp-list-table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.wp-list-table td {
+    vertical-align: middle;
+}
+
+/* Dashboard specific styles */
+.dashboard-widgets-wrap {
+    margin-top: 20px;
+}
+
+.postbox {
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.postbox-header {
+    background: #f8f9fa;
+    border-bottom: 1px solid #ddd;
+    border-radius: 8px 8px 0 0;
+}
+
+.postbox-header h2 {
+    margin: 0;
+    padding: 15px 20px;
+    color: #333;
+    font-size: 16px;
+}
+
+.postbox .inside {
+    padding: 20px;
+}
+
+/* Form validation styles */
+.form-invalid {
+    border-color: #dc3232 !important;
+    box-shadow: 0 0 2px rgba(220, 50, 50, 0.8);
+}
+
+.validation-error {
+    color: #dc3232;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Loading states */
+.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.spinner {
+    float: none;
+    margin: 0 5px 0 0;
+}
+
+/* Settings page specific */
+.form-table th {
+    width: 200px;
+    font-weight: 600;
+}
+
+.form-table .description {
+    color: #666;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* Responsive design */
+@media (max-width: 782px) {
+    .stats-container {
+        flex-direction: column;
+    }
+    
+    .stat-card {
+        margin-bottom: 15px;
+    }
+    
+    #knowledge-form .form-table td input,
+    #knowledge-form .form-table td textarea {
+        max-width: 100%;
+    }
+    
+    .wp-list-table {
+        font-size: 14px;
+    }
+    
+    .button {
+        margin-bottom: 5px;
+    }
+}
+
+/* RTL Support */
+.rtl .stats-container {
+    direction: rtl;
+}
+
+.rtl .stat-card {
+    text-align: center;
+}
+
+.rtl .edit-btn {
+    margin-right: 0;
+    margin-left: 5px;
+}
+
+/* Animation for notices */
+.notice {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom icons */
+.dashicons-format-chat:before {
+    content: "\f125";
+    color: #0073aa;
+}
+
+/* Hover effects for interactive elements */
+.wp-list-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.button {
+    transition: all 0.2s ease;
+}
+
+.button:hover {
+    transform: translateY(-1px);
+}
